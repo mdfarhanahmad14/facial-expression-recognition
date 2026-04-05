@@ -50,7 +50,7 @@ face_cascade = cv2.CascadeClassifier(
 )
 
 cap = cv2.VideoCapture(0)
-print("Camera Started! Q dabao band karne ke liye!")
+print("Camera Started! Press Q to quit!")
 
 while True:
     ret, frame = cap.read()
